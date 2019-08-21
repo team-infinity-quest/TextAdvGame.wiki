@@ -1,2 +1,4 @@
-Here is where the story will be recorded
-The story is within the genre of Syfi
+# Story concepts
+* Syfy but more modern in time (Similar to something like Metal Gear Solid)
+* Branching paths
+* Multiple endings
