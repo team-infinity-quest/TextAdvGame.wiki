@@ -1,4 +1,4 @@
 # Story concepts
-* Syfy but more modern in time (Similar to something like Metal Gear Solid)
+* Fantasy with possibly some syfy elements towards the end
 * Branching paths
 * Multiple endings
