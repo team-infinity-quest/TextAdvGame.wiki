@@ -1,0 +1,2 @@
+<p>The development of (Whatever we name the game) was quite weird and a bit rough. At first the game was only being worked on by Ethan Smith and Luke Podnar, but they got help from Manas and Ricky. With the game being made almost solely while they were in school, very little work ever got done.</p>
+<p>Ethan had fairly ambitious goals for the game, wanting to make a text adventure with elements from several RPGs and a relatively dark and complex story, while still keeping it light hearted and funny.</p>
